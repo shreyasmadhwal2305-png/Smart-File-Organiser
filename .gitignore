@@ -1,0 +1,12 @@
+# Backup files
+*_backup.py
+day45_final_backup.py
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
+*.tmp
+
+REPORTS/*.csv
